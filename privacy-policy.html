@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية — SHARE NOW | Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #050811;
+      --surface: #0b1120;
+      --card: #111a2e;
+      --border: #1f2e4d;
+      --blue: #1565ff;
+      --cyan: #00e5ff;
+      --green: #00e676;
+      --text: #f3f7ff;
+      --muted: #94a8cc;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Arabic", Tahoma, Arial, sans-serif;
+      background: radial-gradient(circle at top right, rgba(21, 101, 255, 0.14), transparent 45%),
+                  radial-gradient(circle at bottom left, rgba(0, 229, 255, 0.1), transparent 40%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 24px 16px 56px;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: linear-gradient(135deg, rgba(21, 101, 255, 0.2), rgba(0, 229, 255, 0.08));
+      border: 1px solid rgba(0, 229, 255, 0.3);
+      border-radius: 20px;
+      padding: 28px 24px;
+      margin-bottom: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .brand h1 {
+      font-size: 1.85rem;
+      letter-spacing: 0.4px;
+      color: #ffffff;
+    }
+
+    .brand p {
+      color: var(--cyan);
+      font-size: 0.95rem;
+      margin-top: 4px;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      border: 1px solid rgba(0, 230, 118, 0.45);
+      background: rgba(0, 230, 118, 0.12);
+      color: var(--green);
+    }
+
+    .lang-toggle {
+      display: flex;
+      gap: 8px;
+    }
+
+    .lang-btn {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 8px 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--blue);
+      border-color: var(--cyan);
+      color: #ffffff;
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      color: var(--cyan);
+      margin-bottom: 10px;
+    }
+
+    p + p {
+      margin-top: 10px;
+    }
+
+    ul {
+      margin: 10px 0 0;
+      padding-inline-start: 22px;
+    }
+
+    li {
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    li strong {
+      color: #ffffff;
+    }
+
+    code {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.86em;
+      color: var(--cyan);
+      direction: ltr;
+      display: inline-block;
+    }
+
+    a {
+      color: var(--cyan);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    [data-lang] {
+      display: none;
+    }
+
+    [data-lang].visible {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>SHARE NOW</h1>
+        <p data-lang="ar" class="visible">سياسة الخصوصية — نقل ملفات محلي 100% دون إنترنت</p>
+        <p data-lang="en">Privacy Policy — 100% Offline Local File Transfer</p>
+        <div class="meta-row">
+          <span class="badge visible" data-lang="ar">صفر خوادم سحابية • لا تتبع</span>
+          <span class="badge" data-lang="en">Zero Cloud Servers • No Tracking</span>
+          <span>Package: <code>com.aistudio.sharenow.vqrzkm</code></span>
+          <span class="visible" data-lang="ar">تاريخ السريان: 4 ديسمبر 2026</span>
+          <span data-lang="en">Effective Date: December 4, 2026</span>
+        </div>
+      </div>
+
+      <div class="lang-toggle" aria-label="Language switcher">
+        <button type="button" class="lang-btn active" id="btn-ar" onclick="setLanguage('ar')">العربية</button>
+        <button type="button" class="lang-btn" id="btn-en" onclick="setLanguage('en')">English</button>
+      </div>
+    </header>
+
+    <!-- ARABIC CONTENT -->
+    <main data-lang="ar" class="visible">
+      <section>
+        <h2>1. نظرة عامة والتزامنا بالخصوصية</h2>
+        <p>
+          تم تصميم تطبيق <strong>SHARE NOW</strong> (معرّف الحزمة: <code>com.aistudio.sharenow.vqrzkm</code>)
+          لتمكين نقل الملفات بسرعة وأمان بين الأجهزة القريبة أو بين الهاتف ومتصفح الكمبيوتر محليًا دون الحاجة إلى
+          اتصال بالإنترنت أو إنشاء حساب أو استخدام أي خوادم سحابية خارجية.
+        </p>
+        <p>
+          نحن لا نجمع ولا نبيع ولا نشارك أي بيانات شخصية، ولا يحتوي التطبيق على أي حزم إعلانات أو أدوات تتبع
+          أو تحليلات سلوكية.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. البيانات التي يعالجها التطبيق (محليًا على جهازك فقط)</h2>
+        <ul>
+          <li><strong>معرّف واسم الجهاز المحلي:</strong> يُنشأ اسم عرض ومعرّف جهاز عشوائي محليًا لتعريف جهازك أمام الأجهزة القريبة عند الإرسال أو الاستقبال، ويمكنك تعديله في أي وقت من الإعدادات.</li>
+          <li><strong>الملفات المختارة للنقل:</strong> تُقرأ فقط الملفات أو الصور أو المجلدات أو ملفات APK التي تختارها صراحةً، وتُرسل مباشرةً إلى الجهاز المستقبِل عبر الشبكة المحلية (Wi-Fi أو Hotspot أو Wi-Fi Direct) مع التحقق من سلامتها عبر <code>SHA-256</code>.</li>
+          <li><strong>سجل النقل والأجهزة الموثوقة:</strong> يُحفظ سجل العمليات وقائمة الأجهزة الموثوقة وتفضيلات التطبيق (مثل المظهر واللغة) محليًا على جهازك فقط عبر قاعدة بيانات <code>Room</code> و<code>DataStore</code>.</li>
+          <li><strong>مجلد الحفظ العام:</strong> تُحفظ الملفات المستلمة محليًا داخل مجلد <code>Download/SHARE NOW</code> (والمجلد الفرعي <code>PC_Bridge</code> لملفات الكمبيوتر).</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. الخزنة الخاصة والتشفير</h2>
+        <ul>
+          <li><strong>تشفير AES-256-GCM:</strong> الملفات المستوردة إلى <strong>الخزنة الخاصة (Privacy Vault)</strong> يتم تشفيرها محليًا على جهازك ولا تغادره أبدًا.</li>
+          <li><strong>رمز PIN والبصمة الحيوية:</strong> يُحفظ رمز الـ PIN بشكل مجزّأ وآمن محليًا، وعند تفعيل البصمة يتم التحقق عبر نظام الأندرويد القياسي (<code>BiometricPrompt</code>) دون أن يطّلع التطبيق على بياناتك الحيوية أو يخزنها.</li>
+          <li><strong>تشفير النقل المحلي:</strong> يدعم التطبيق تشفير أجزاء الملفات عبر الشبكة المحلية باستخدام <code>AES-GCM</code>.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. الأذونات المطلوبة وسبب استخدامها</h2>
+        <ul>
+          <li><strong>الشبكة والواي فاي (<code>INTERNET</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_STATE</code>, <code>ACCESS_NETWORK_STATE</code>, <code>CHANGE_NETWORK_STATE</code>):</strong> تُستخدم حصرًا للاتصال المحلي بين الأجهزة، قراءة عنوان الشبكة وبوابة نقطة الاتصال، وتشغيل خادم <code>Drop</code> و<code>PC Bridge</code> على الشبكة المحلية دون إرسال أي بيانات عبر الإنترنت.</li>
+          <li><strong>الأجهزة القريبة والموقع (<code>NEARBY_WIFI_DEVICES</code> على Android 13+ / <code>ACCESS_FINE_LOCATION</code> و<code>ACCESS_COARSE_LOCATION</code> حتى Android 12 فقط):</strong> يفرضها نظام Android لاكتشاف أجهزة <code>Wi-Fi Direct</code> وإنشاء أو قراءة نقطة الاتصال المحلية. لا يقوم التطبيق بتتبع موقعك الجغرافي (GPS) أو تخزينه أو مشاركته مطلقًا.</li>
+          <li><strong>الكاميرا (<code>CAMERA</code> — اختياري):</strong> تُستخدم فقط لمسح رمز الاستجابة السريعة (QR) للاقتران السريع بين الأجهزة. لا يتم التقاط أو حفظ أو إرسال أي صور أو فيديو من الكاميرا.</li>
+          <li><strong>الخدمة الأمامية والإشعارات (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code>, <code>POST_NOTIFICATIONS</code>):</strong> لإتمام عمليات نقل الملفات الكبيرة في الخلفية عبر <code>WorkManager</code> وعرض شريط التقدم للمستخدم.</li>
+          <li><strong>اختيار الملفات بدون أذونات تخزين شاملة:</strong> نعتمد على أداة اختيار الصور الرسمية (Photo Picker) وإطار وصول التخزين (SAF)؛ لذا لا نطلب أذونات قراءة التخزين الواسعة.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. الجلسات المؤقتة وحذف البيانات</h2>
+        <ul>
+          <li>في ميزة <strong>SHARE NOW Drop</strong>، يتم حذف الملفات المؤقتة تلقائيًا فور إغلاق الجلسة أو انتهاء مدتها المحددة.</li>
+          <li>يمكنك في أي وقت مسح سجل النقل، إلغاء الأجهزة الموثوقة، إتلاف ملفات الخزنة الخاصة نهائيًا، أو إلغاء تثبيت التطبيق لحذف جميع بياناته المحلية بالكامل.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>6. خصوصية الأطفال والتحديثات والتواصل</h2>
+        <p>
+          التطبيق مناسب للاستخدام العام ولا يجمع عن عمد أي بيانات شخصية من الأطفال أو البالغين. في حال إجراء أي تحديث
+          على هذه السياسة، سيتم نشر النسخة المحدثة في هذه الصفحة مع تحديث تاريخ السريان.
+        </p>
+        <p>
+          للاستفسارات المتعلقة بالخصوصية، يمكنك التواصل عبر البريد الإلكتروني:
+          <a href="mailto:efootballpes2025ff@gmail.com">efootballpes2025ff@gmail.com</a>
+        </p>
+      </section>
+    </main>
+
+    <!-- ENGLISH CONTENT -->
+    <main data-lang="en">
+      <section>
+        <h2>1. Overview &amp; Privacy Commitment</h2>
+        <p>
+          <strong>SHARE NOW</strong> (Package ID: <code>com.aistudio.sharenow.vqrzkm</code>) is built to transfer
+          files directly between nearby devices or between your phone and a PC browser completely offline, with zero
+          cloud servers, no user accounts, no advertisements, and no analytics or tracking SDKs.
+        </p>
+        <p>
+          We do not collect, sell, rent, or transmit your personal data or transferred files to any external server.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Data Processed Locally on Your Device</h2>
+        <ul>
+          <li><strong>Local Device Identity:</strong> A display name and random device identifier are stored locally so nearby devices can identify your device during pairing. You can edit your device name anytime in Settings.</li>
+          <li><strong>User-Selected Files:</strong> Only the photos, videos, documents, folders, or APKs you explicitly select are read and streamed directly to the target device over local Wi-Fi, Local Hotspot, or Wi-Fi Direct, verified via <code>SHA-256</code>.</li>
+          <li><strong>Transfer History &amp; Trusted Devices:</strong> Transfer logs, trusted device fingerprints, and app preferences (theme, language, buffer settings) remain strictly on your device inside local <code>Room</code> and <code>DataStore</code> storage.</li>
+          <li><strong>Public Downloads Storage:</strong> Received files are saved locally in <code>Download/SHARE NOW</code> (and <code>Download/SHARE NOW/PC_Bridge</code> for PC uploads).</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Privacy Vault &amp; Encryption</h2>
+        <ul>
+          <li><strong>AES-256-GCM Encryption:</strong> Files imported into the <strong>Privacy Vault</strong> are encrypted locally on your device and never leave your device.</li>
+          <li><strong>PIN &amp; Biometrics:</strong> Vault PIN credentials are stored locally in salted hashed form. Biometric unlock uses Android's system <code>BiometricPrompt</code>; SHARE NOW never accesses or stores raw biometric data.</li>
+          <li><strong>Encrypted Local Transfers:</strong> Optional end-to-end <code>AES-GCM</code> chunk encryption protects transfers across local Wi-Fi or Hotspot links.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Android Permissions &amp; How They Are Used</h2>
+        <ul>
+          <li><strong>Wi-Fi &amp; Network (<code>INTERNET</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_STATE</code>, <code>ACCESS_NETWORK_STATE</code>, <code>CHANGE_NETWORK_STATE</code>):</strong> Used strictly for local socket transfers, reading local IP/hotspot gateway addresses, NSD discovery, and running local HTTP servers (Drop &amp; PC Bridge) with zero external internet usage.</li>
+          <li><strong>Nearby Devices &amp; Location (<code>NEARBY_WIFI_DEVICES</code> on Android 13+ / <code>ACCESS_FINE_LOCATION</code> &amp; <code>ACCESS_COARSE_LOCATION</code> capped at Android 12):</strong> Required by Android solely to discover Wi-Fi Direct peers and create or read a Local-Only Hotspot. GPS location is never tracked, logged, or shared.</li>
+          <li><strong>Camera (<code>CAMERA</code> — Optional):</strong> Used solely to scan QR codes for instant offline device pairing. No camera photos or video streams are saved or transmitted.</li>
+          <li><strong>Foreground Data Sync &amp; Notifications (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code>, <code>POST_NOTIFICATIONS</code>):</strong> Keeps active transfers reliable in the background via <code>WorkManager</code> and displays progress notifications.</li>
+          <li><strong>Zero Broad Storage Permissions:</strong> File selection uses Android's Photo Picker and Storage Access Framework (SAF); broad storage permissions are never requested.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Temporary Sessions &amp; Data Deletion</h2>
+        <ul>
+          <li>Temporary staged files in <strong>SHARE NOW Drop</strong> are automatically wiped when the timer expires or when you close the session.</li>
+          <li>You may clear transfer history, revoke trusted devices, permanently shred files in Privacy Vault, or uninstall the app at any time to erase all local data.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>6. Children's Privacy, Updates &amp; Contact</h2>
+        <p>
+          SHARE NOW does not knowingly collect personal information from children or adults. Any updates to this
+          policy will be reflected on this page with an updated effective date.
+        </p>
+        <p>
+          For privacy questions or support, contact:
+          <a href="mailto:efootballpes2025ff@gmail.com">efootballpes2025ff@gmail.com</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      SHARE NOW • Offline File Transfer Platform • All processing stays on your local devices.
+    </footer>
+  </div>
+
+  <script>
+    function setLanguage(lang) {
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.querySelectorAll('[data-lang]').forEach(function (el) {
+        if (el.getAttribute('data-lang') === lang) {
+          el.classList.add('visible');
+        } else {
+          el.classList.remove('visible');
+        }
+      });
+      document.getElementById('btn-ar').classList.toggle('active', lang === 'ar');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+  </script>
+</body>
+</html>
